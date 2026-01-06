@@ -1,0 +1,112 @@
+#pojemnik {
+    width: 80%;
+    min-width: 900px;
+    margin: 0 auto;
+    font-family: Arial;
+}
+
+p::first-letter {
+    font-size: 200%;
+    
+    margin-left: 1.5%;
+}
+
+p::first-line {
+    text-decoration: underline;
+}
+
+header {
+    width: 100%;
+    background-image: url("tlo-wzor.png");
+    background-repeat: repeat-x;
+    background-size: auto 100%;
+    box-sizing: border-box;
+
+    font-size: 100%;
+    padding: 0.5%;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+}
+
+header::first-letter {
+    font-size: 140%;
+}
+
+nav {
+    width: 20%;
+    box-sizing: border-box;
+    float: left;
+}
+
+nav ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    margin-top: 20%;
+}
+
+nav li {
+    width: 50%;
+    margin: 5% auto;
+    padding: 2%;
+    background-color: #C0C0C0;
+    border: 2px outset black;
+
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 100%;
+}
+nav li a {
+    text-decoration: none;
+}
+
+#content {
+    height: 30vw;
+    overflow-y: auto;
+    padding-left: 1%;
+    width: 80%;
+    box-sizing: border-box;
+    float: left;
+    border-left: 1px solid #D6ECAE;
+    padding-top: 1%;
+}
+
+#content::first-line {
+    font-size: 120%;
+    color: #14556B;
+    letter-spacing: 7px;
+}
+
+#content ul {
+    list-style-type: square;
+}
+
+.kwiatki {
+    font-size: 120%;
+    color: #73AFB7;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.kwiatki::before {
+    content: "Uwaga !!!!";
+}
+
+.kwiatki::first-letter {
+    margin-left: 0;
+}
+
+h2 {
+    color: #999933;
+    margin: 0;
+}
+
+footer {
+    clear: both;
+    box-sizing: border-box;
+    border-top: 1px solid black;
+    text-decoration: underline;
+}
